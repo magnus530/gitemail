@@ -1,4 +1,11 @@
-# gitemail
+```
+       _ _                       _ _ 
+  __ _(_) |_ ___ _ __ ___   __ _(_) |
+ / _` | | __/ _ \ '_ ` _ \ / _` | | |
+| (_| | | ||  __/ | | | | | (_| | | |
+ \__, |_|\__\___|_| |_| |_|\__,_|_|_|
+ |___/                               
+```
 
 ###### A program that generates a social network of names and email adresses based on github usernames. It is first a CLI application that finds collaborators, followers, and commiters, but it also supports a fully localized web GUI dashboard to visualize the connections.
 
@@ -10,14 +17,8 @@ Requirements:
 ```bash
 git clone https://github.com/magnus530/gitemail.git
 cd gitemail
-chmod +x gitemail.py server.py
+chmod +x gitemail.py
 ```
-
-## GUI usage:
-
-###### python3 ~/gitemail/server.py
-
-This runs locally on http://127.0.0.1:8000
 
 ## Terminal usage:
 
