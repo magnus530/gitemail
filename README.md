@@ -7,7 +7,7 @@
  |___/                               
 ```
 
-###### A program that generates a social network of names and email adresses based on github usernames. It is first a CLI application that finds collaborators, followers, and commiters, but it also supports a fully localized web GUI dashboard to visualize the connections.
+###### Generate a social network of names and email adresses based on github usernames. It is first a CLI application that finds collaborators, followers, and commiters, but it also supports a fully localized web GUI dashboard to visualize the connections.
 
 ## Installation
 
